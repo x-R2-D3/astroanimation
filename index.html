@@ -4,124 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Astro Animation</title>
-  <style>
-    /* Basic styling so the page looks clean */
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #111;
-      color: #fff;
-      line-height: 1.6;
-    }
-
-    header {
-      text-align: center;
-      padding: 60px 20px 40px;
-    }
-
-    h1 {
-      font-size: 2.5rem;
-      margin-bottom: 10px;
-    }
-
-    .tagline {
-      color: #aaa;
-      font-size: 1.1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-
-    section {
-      margin-bottom: 60px;
-    }
-
-    h2 {
-      border-bottom: 1px solid #333;
-      padding-bottom: 10px;
-      margin-bottom: 20px;
-    }
-
-    .demo-reel {
-      background-color: #222;
-      padding: 40px;
-      text-align: center;
-      border-radius: 8px;
-    }
-
-    .project {
-      margin-bottom: 40px;
-    }
-
-    .project img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 6px;
-      display: block;
-      margin-bottom: 10px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 40px 20px;
-      color: #777;
-      font-size: 0.9rem;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
-    <h1>Astro Animation</h1>
-    <p class="tagline">Animation Portfolio</p>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">Astro Animation</a>
+      <nav>
+        <a class="active" href="index.html">Demo Reel</a>
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
+    <h1>Demo Reel</h1>
+    <p class="lede">Isabel Whelchel</p>
 
-    <!-- Demo Reel Section -->
-    <section>
-      <h2>Demo Reel</h2>
-      <div class="demo-reel">
-        <p>Your demo reel will go here.</p>
-        <p>(Suspenseful Music)</p>
-      </div>
-    </section>
+    <div class="placeholder video-slot">
+      Demo reel video goes here.<br>
+      Replace this box with a YouTube or Vimeo embed, or an MP4 in the images folder.
+    </div>
+    <p class="caption">Replace the dark box above once the reel file or link is ready.</p>
 
-    <!-- Projects Section -->
-    <section>
-      <h2>Selected Work</h2>
-
-      <div class="project">
-        <h3>Project Title 1</h3>
-        <p>Short description of the project goes here.</p>
-        <!-- Example image placeholder. Replace with your actual image later -->
-        <!-- <img src="images/project1.jpg" alt="Project 1"> -->
-      </div>
-
-      <div class="project">
-        <h3>Project Title 2</h3>
-        <p>Short description of the project goes here.</p>
-      </div>
-
-    </section>
-
-    <!-- About Section -->
-    <section>
-      <h2>About</h2>
-      <p>
-        Write a short paragraph about yourself and your animation work here.
-      </p>
-    </section>
-
+    <p><a href="work.html">View selected work</a></p>
+    <a class="back" href="#">↑ Back to Top</a>
   </main>
 
   <footer>
-    <p>&copy; 2026 Astro Animation</p>
+    <p>You've reached the end...</p>
+    <p><a href="mailto:astroanimation@yahoo.com">astroanimation@yahoo.com</a></p>
   </footer>
-
 </body>
 </html>
